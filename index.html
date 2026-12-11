@@ -114,6 +114,29 @@ main {
   padding: 0 28px;
 }
 
+.parlor-photo {
+  max-width: 1040px;
+  margin: 0 auto 58px;
+  padding: 0 28px;
+  text-align: center;
+}
+.parlor-photo img {
+  display: block;
+  width: 100%;
+  max-height: 560px;
+  object-fit: cover;
+  object-position: center;
+}
+.photo-caption {
+  margin-top: 10px;
+  color: var(--muted);
+  font: 10px Arial, sans-serif;
+  letter-spacing: .16em;
+}
+@media (max-width: 720px) {
+  .parlor-photo { padding: 0 20px; margin-bottom: 42px; }
+}
+
 .section-heading {
   text-align: center;
   margin: 15px 0 30px;
@@ -258,6 +281,11 @@ footer {
   <p>Eugene was right, and I've had the good fortune to explore quite a few of them.</p>
   <p>Performing, inventing, writing, researching and collecting — each has offered something different.</p>
   <p>This website is a look inside some of those places — and an invitation to explore.</p>
+</section>
+
+<section class="parlor-photo" aria-label="The Parlor of Mystery">
+  <img src="https://static.wixstatic.com/media/e5cd72_500e373107394eaea392a5743bd7d87a~mv2.jpg/v1/fill/w_1200,h_850,al_c,q_85/e5cd72_500e373107394eaea392a5743bd7d87a~mv2.jpg" alt="The Parlor of Mystery" loading="eager">
+  <div class="photo-caption">THE PARLOR OF MYSTERY</div>
 </section>
 
 <main>
