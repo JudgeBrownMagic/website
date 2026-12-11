@@ -6,103 +6,130 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Judge Brown Magic | Judge Gary Brown, M.M.C.</title>
 <meta name="description" content="The magical world of Judge Gary Brown — magician, writer, inventor and historian.">
+
 <style>
 :root {
-  --ink: #24221f;
-  --paper: #f7f4ec;
-  --muted: #716b60;
+  --ink: #292720;
+  --paper: #f8f6f0;
+  --soft: #eeeae0;
+  --muted: #777064;
   --accent: #94764e;
-  --line: #d9d2c5;
+  --line: #dcd6c9;
 }
+
 * { box-sizing: border-box; }
+
 html { scroll-behavior: smooth; }
+
 body {
   margin: 0;
-  color: var(--ink);
   background: var(--paper);
+  color: var(--ink);
   font-family: Georgia, "Times New Roman", serif;
-  line-height: 1.65;
+  font-size: 17px;
+  line-height: 1.75;
 }
+
 header {
   text-align: center;
-  padding: 42px 20px 25px;
+  padding: 42px 20px 28px;
 }
+
 .brand {
-  font-family: Arial, sans-serif;
-  font-size: clamp(27px, 5vw, 43px);
-  letter-spacing: .13em;
-  font-weight: 500;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(30px, 5vw, 43px);
+  letter-spacing: .07em;
+  font-weight: normal;
 }
+
 .name {
-  margin-top: 8px;
-  font-size: 18px;
+  margin-top: 5px;
+  font-size: 17px;
 }
+
 .tagline {
-  margin-top: 4px;
+  margin-top: 5px;
   color: var(--muted);
-  font-family: Arial, sans-serif;
-  font-size: 13px;
-  letter-spacing: .12em;
+  font: 11px Arial, sans-serif;
+  letter-spacing: .16em;
 }
+
 nav {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 12px 27px;
+  gap: 12px 28px;
   padding: 17px 15px;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
-  font: 12px Arial, sans-serif;
-  letter-spacing: .12em;
+  font: 11px Arial, sans-serif;
+  letter-spacing: .13em;
 }
+
 nav a {
   color: var(--ink);
   text-decoration: none;
 }
+
 nav a:hover { color: var(--accent); }
+
+.quote-band {
+  width: 100%;
+  background: var(--soft);
+  padding: 62px 25px 55px;
+  text-align: center;
+}
+
+.quote-band blockquote {
+  max-width: 1100px;
+  margin: 0 auto;
+  font-size: clamp(30px, 4.5vw, 49px);
+  font-style: italic;
+  font-weight: normal;
+  line-height: 1.3;
+}
+
+.quote-credit {
+  margin-top: 20px;
+  color: var(--muted);
+  font: 11px Arial, sans-serif;
+  letter-spacing: .17em;
+}
+
+.introduction {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 48px 30px 55px;
+  text-align: center;
+  font-size: 19px;
+}
+
+.introduction p {
+  margin: 0 auto 17px;
+}
+
 main {
   max-width: 1120px;
   margin: auto;
   padding: 0 28px;
 }
-.hero {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 48px;
-  align-items: center;
-  padding: 65px 0 60px;
-}
-.hero img {
-  width: 100%;
-  height: 390px;
-  object-fit: cover;
-  display: block;
-}
-h1, h2, h3 { font-weight: normal; line-height: 1.25; }
-.hero h1 {
-  font-size: clamp(31px, 4vw, 46px);
-  font-style: italic;
-  margin: 0 0 5px;
-}
-.credit {
-  color: var(--muted);
-  font-size: 15px;
-  margin-bottom: 28px;
-}
-.hero p { font-size: 17px; }
-.intro { max-width: 540px; }
+
 .section-heading {
   text-align: center;
-  margin: 25px 0 32px;
+  margin: 15px 0 30px;
 }
+
 .section-heading h2 {
-  font-size: 30px;
+  font-size: 31px;
+  font-weight: normal;
   margin: 0;
 }
+
 .section-heading p {
   color: var(--muted);
-  margin: 7px 0 0;
+  margin: 5px 0 0;
 }
+
 .cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -111,66 +138,98 @@ h1, h2, h3 { font-weight: normal; line-height: 1.25; }
   border: 1px solid var(--line);
   margin-bottom: 65px;
 }
+
 .card {
   background: var(--paper);
-  padding: 30px 25px;
+  padding: 30px 26px;
   min-height: 190px;
 }
+
 .card h3 {
-  font-size: 23px;
-  margin: 0 0 7px;
+  font-size: 25px;
+  font-weight: normal;
+  margin: 0 0 8px;
 }
-.card p { color: var(--muted); margin: 0 0 16px; }
+
+.card p {
+  color: #5e594f;
+  margin: 0 0 18px;
+  font-size: 16px;
+}
+
+.card strong { color: var(--ink); font-weight: normal; }
+
 .card a, .text-link {
   color: var(--accent);
   text-decoration: none;
-  font: 12px Arial, sans-serif;
-  letter-spacing: .1em;
+  font: 11px Arial, sans-serif;
+  letter-spacing: .12em;
   text-transform: uppercase;
 }
+
 .card a:hover, .text-link:hover { text-decoration: underline; }
+
 .feature {
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
-  padding: 48px 0;
+  padding: 45px 0;
   margin-bottom: 55px;
   text-align: center;
 }
-.feature h2 { font-size: 30px; margin: 0 0 10px; }
-.feature p { max-width: 680px; margin: 0 auto 15px; }
-.quote {
+
+.feature h2 {
+  font-size: 31px;
+  font-weight: normal;
+  margin: 0 0 10px;
+}
+
+.feature p {
+  max-width: 680px;
+  margin: 0 auto 16px;
+}
+
+.mcbride {
+  width: 100%;
+  background: var(--soft);
+  padding: 58px 28px 52px;
   text-align: center;
-  max-width: 760px;
-  margin: 65px auto;
-  font-size: 22px;
+  margin-top: 25px;
+}
+
+.mcbride blockquote {
+  max-width: 950px;
+  margin: 0 auto;
+  font-size: clamp(23px, 3vw, 34px);
   font-style: italic;
+  line-height: 1.5;
 }
-.quote small {
-  display: block;
-  margin-top: 12px;
-  color: var(--muted);
-  font: 12px Arial, sans-serif;
-  letter-spacing: .1em;
+
+.mcbride .quote-credit {
+  margin-top: 24px;
 }
+
 footer {
   border-top: 1px solid var(--line);
   text-align: center;
   padding: 25px;
   color: var(--muted);
-  font: 11px Arial, sans-serif;
-  letter-spacing: .1em;
+  font: 10px Arial, sans-serif;
+  letter-spacing: .13em;
 }
+
 @media (max-width: 720px) {
   header { padding-top: 30px; }
   nav { gap: 13px 18px; }
+  .quote-band { padding: 42px 22px; }
+  .introduction { padding: 35px 22px 40px; font-size: 17px; }
   main { padding: 0 20px; }
-  .hero { grid-template-columns: 1fr; gap: 25px; padding: 35px 0 45px; }
-  .hero img { height: 260px; }
   .cards { grid-template-columns: 1fr; }
-  .card { min-height: auto; padding: 24px; }
+  .card { min-height: auto; padding: 25px; }
+  .mcbride { padding: 42px 23px; }
 }
 </style>
 </head>
+
 <body>
 
 <header>
@@ -189,66 +248,66 @@ footer {
   <a href="#meet">MEET</a>
 </nav>
 
+<section class="quote-band">
+  <blockquote>“The House of Magic has many rooms.”</blockquote>
+  <div class="quote-credit">— EUGENE BURGER</div>
+</section>
+
+<section class="introduction">
+  <p>Eugene was right, and I've had the good fortune to explore quite a few of them.</p>
+  <p>Performing, inventing, writing, researching and collecting — each has offered something different.</p>
+  <p>This website is a look inside some of those places — and an invitation to explore.</p>
+</section>
+
 <main>
-  <section class="hero">
-    <div class="intro">
-      <h1>“The House of Magic has many rooms.”</h1>
-      <div class="credit">— Eugene Burger</div>
-      <p>It has been my good fortune to explore quite a few of those rooms.</p>
-      <p>From performing and inventing to writing, collecting, researching magic's history, and exploring its mysteries, each space has offered something different.</p>
-      <p>This website is a look inside some of those places — and an invitation to join me.</p>
-    </div>
-    <img
-      src="https://static.wixstatic.com/media/e5cd72_500e373107394eaea392a5743bd7d87a~mv2.jpg/v1/fill/w_1200,h_850,al_c,q_85/e5cd72_500e373107394eaea392a5743bd7d87a~mv2.jpg"
-      alt="The Parlor of Mystery">
-  </section>
 
   <div class="section-heading">
     <h2>A Few Rooms in the House</h2>
-    <p>Come in and have a look around.</p>
   </div>
 
   <section class="cards">
+
     <article class="card" id="see">
       <h3>SEE</h3>
-      <p><strong>Witness the Mystery!</strong><br>A selection of performances, appearances, and magical moments.</p>
+      <p><strong>Witness the Mystery!</strong><br>Performances, appearances, and magical moments.</p>
       <a href="https://www.judgebrownmagic.com/videos">Explore SEE →</a>
     </article>
 
     <article class="card" id="moving-wonders">
       <h3>Moving Wonders</h3>
-      <p><strong>Magic images from the past.</strong><br>Old illustrations brought to life through hand-colouring and animation.</p>
+      <p><strong>Magic images from the past.</strong><br>Old illustrations brought to life through hand-colouring and animation. A fresh look at the imagination and artistry of great conjuring texts.</p>
       <a href="https://www.judgebrownmagic.com/moving-wonders">Enter Moving Wonders →</a>
     </article>
 
     <article class="card" id="hear">
       <h3>HEAR</h3>
-      <p><strong>Conversations about the craft.</strong><br>Interviews, podcasts, and discussions about magic and its history.</p>
+      <p><strong>Conversations about the craft.</strong><br>Interviews, podcasts, and discussions about magic, its history, its practitioners, and the ideas behind the art.</p>
       <a href="https://www.judgebrownmagic.com/hear">Listen →</a>
     </article>
 
     <article class="card" id="read">
       <h3>READ</h3>
-      <p><strong>Words, ideas, and investigations.</strong><br>Books, articles, essays, and excursions into the curious history of conjuring.</p>
+      <p><strong>Words, ideas, and investigations.</strong><br>Books, articles, essays, and occasional excursions into the curious history of conjuring.</p>
       <a href="https://www.judgebrownmagic.com/publications">Explore the Library →</a>
     </article>
 
     <article class="card" id="explore">
       <h3>EXPLORE</h3>
-      <p><strong>The tools of the magi.</strong><br>Original inventions, unusual apparatus, experiments, and discoveries.</p>
+      <p><strong>The tools of the magi.</strong><br>Original inventions, unusual apparatus, experiments, and discoveries from a lifetime of exploration.</p>
       <a href="https://www.judgebrownmagic.com/effects">Take a Look →</a>
     </article>
 
     <article class="card" id="gifts">
       <h3>GIFTS</h3>
-      <p><strong>Magic For You. For Free. Really.</strong><br>Free downloads, tricks, and surprises.</p>
+      <p><strong>Magic For You. For Free. Really.</strong><br>Free downloads, tricks and surprises.</p>
       <a href="https://www.judgebrownmagic.com/freemagic">Find a Gift →</a>
     </article>
+
   </section>
 
   <section class="feature">
-    <h2>Penn & Teller</h2>
-    <p>A special part of my journey through the world of magic. More to come in this section.</p>
+    <h2>Penn &amp; Teller</h2>
+    <p>A special part of my journey through the world of magic.</p>
     <a class="text-link" href="https://www.judgebrownmagic.com/videos">See performances and appearances →</a>
   </section>
 
@@ -258,11 +317,14 @@ footer {
     <a class="text-link" href="https://www.judgebrownmagic.com/about">Meet Judge Brown →</a>
   </section>
 
-  <div class="quote">
-    “Judge Gary Brown is a wonderful magician, creator, inventor and one of the most passionate historians and teachers of magic I know.”
-    <small>— JEFF McBRIDE</small>
-  </div>
 </main>
+
+<section class="mcbride">
+  <blockquote>
+    “Judge Gary Brown is a wonderful magician, creator, inventor and one of the most passionate historians and teachers of magic I know.”
+  </blockquote>
+  <div class="quote-credit">— JEFF McBRIDE</div>
+</section>
 
 <footer>
   JUDGE BROWN MAGIC · JUDGE GARY BROWN, M.M.C.
