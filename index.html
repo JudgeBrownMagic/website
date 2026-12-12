@@ -257,6 +257,8 @@ footer {
 .card-art svg{width:100%;height:100%;overflow:visible}
 .card-art img{width:100%;height:100%;object-fit:contain}.card-art:has(svg){display:none}.card:has(.card-art:has(svg)){gap:0}.card:has(.card-art:has(svg)) .card-copy{width:100%}.card-art:has(img){width:160px;min-width:160px;height:150px}.card-art.moving-single img{object-fit:cover;object-position:left center}
 .card-copy{flex:1}
+.spell-book-art{width:150px;height:120px;margin:0 auto 18px}
+.spell-book-art .icon-sprite{width:100%;height:100%}
 .card h3{font-size:22px;letter-spacing:.07em;text-transform:uppercase;margin:0 0 7px}
 @media(max-width:720px){.cards{grid-template-columns:1fr}.card{padding:18px;gap:16px}.card-art:has(img){width:130px;min-width:130px;height:125px}.card h3{font-size:20px}}
 
@@ -309,12 +311,12 @@ footer {
 <main>
 
   <section class="cards">
-<article class="card" id="see"><div class="card-art"><span class="icon-sprite eye" aria-hidden="true"></span></div><div class="card-copy"><h3>SEE</h3><p><strong>Witness the Mystery!</strong><br>Performances, appearances, and magical moments.</p><a href="https://www.judgebrownmagic.com/videos">Explore SEE →</a></div></article>
-<article class="card" id="moving-wonders"><div class="card-art moving-single"><img src="images/moving-wonders-samples.jpg" alt="One selected hand-coloured illustration from Hoffmann’s Modern Magic"></div><div class="card-copy"><h3>MOVING WONDERS</h3><p><strong>Magic images from the past.</strong><br>Old illustrations brought to life through hand-colouring and animation. A fresh look at the imagination and artistry of great conjuring texts.</p><a href="https://www.judgebrownmagic.com/moving-wonders">Enter Moving Wonders →</a></div></article>
-<article class="card" id="hear"><div class="card-art"><span class="icon-sprite horn" aria-hidden="true"></span></div><div class="card-copy"><h3>HEAR</h3><p><strong>Conversations about the craft.</strong><br>Interviews, podcasts, and discussions about magic, its history, its practitioners, and the ideas behind the art.</p><a href="https://www.judgebrownmagic.com/hear">Listen →</a></div></article>
-<article class="card" id="read"><div class="card-art"><span class="icon-sprite quill" aria-hidden="true"></span></div><div class="card-copy"><h3>READ</h3><p><strong>Words, ideas, and investigations.</strong><br>Books, articles, essays, and occasional excursions into the curious history of conjuring.</p><a href="https://www.judgebrownmagic.com/publications">Explore the Library →</a></div></article>
-<article class="card" id="explore"><div class="card-art"><span class="icon-sprite magnifier" aria-hidden="true"></span></div><div class="card-copy"><h3>EXPLORE</h3><p><strong>The tools of the magi.</strong><br>Original inventions, unusual apparatus, experiments, and discoveries from a lifetime of exploration.</p><a href="https://www.judgebrownmagic.com/effects">Take a Look →</a></div></article>
-<article class="card" id="gifts"><div class="card-art"><span class="icon-sprite parcel" aria-hidden="true"></span></div><div class="card-copy"><h3>GIFTS</h3><p><strong>Magic For You. For Free. Really.</strong><br>Free downloads, tricks and surprises.</p><a href="https://www.judgebrownmagic.com/freemagic">Find a Gift →</a></div></article>
+<article class="card" id="see"><div class="card-art"><span class="icon-sprite eye" aria-hidden="true"></span></div><div class="card-copy"><h3>SEE</h3><p>Performances and appearances.</p><a href="https://www.judgebrownmagic.com/videos">SEE</a></div></article>
+<article class="card" id="moving-wonders"><div class="card-art moving-single"><img src="images/moving-wonders-samples.jpg" alt="One selected hand-coloured illustration from Hoffmann’s Modern Magic"></div><div class="card-copy"><h3>MOVING WONDERS</h3><p><strong>Old illustrations brought to life through hand-colouring and animation.</strong></p><a href="https://www.judgebrownmagic.com/moving-wonders">Enter Moving Wonders →</a></div></article>
+<article class="card" id="hear"><div class="card-art"><span class="icon-sprite horn" aria-hidden="true"></span></div><div class="card-copy"><h3>HEAR</h3><p><strong>Artful Conversations</strong> about the craft.<br><strong>Interviews and podcasts.</strong></p><a href="https://www.judgebrownmagic.com/hear">Listen →</a></div></article>
+<article class="card" id="read"><div class="card-copy"><h3>READ</h3><p>Books and articles about magic.</p><a href="https://www.judgebrownmagic.com/publications">Explore the Library →</a></div></article>
+<article class="card" id="explore"><div class="card-art"><span class="icon-sprite magnifier" aria-hidden="true"></span></div><div class="card-copy"><h3>EXPLORE</h3><p>Tools of the magic, original inventions and apparatus.</p><a href="https://www.judgebrownmagic.com/effects">Take a Look →</a></div></article>
+<article class="card" id="gifts"><div class="card-art"><span class="icon-sprite parcel" aria-hidden="true"></span></div><div class="card-copy"><h3>GIFTS</h3><p>Free downloads, tricks and surprises.</p><a href="https://www.judgebrownmagic.com/freemagic">Find a Gift →</a></div></article>
   </section>
 
   <section class="feature">
@@ -327,7 +329,8 @@ footer {
 
   <section class="feature" id="spell-book">
     <h2>The Spell Book</h2>
-    <p>Articles, observations, and occasional excursions into the art, history, and curious corners of conjuring.</p>
+    <div class="spell-book-art"><span class="icon-sprite quill" aria-hidden="true"></span></div>
+    <p>A blog featuring...</p>
     <a class="text-link" href="spell-book/">Enter the Spell Book →</a>
   </section>
 
